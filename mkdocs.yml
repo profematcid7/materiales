@@ -1,0 +1,17 @@
+site_name: Mi Sitio Educativo
+theme:
+  name: material
+  language: es
+
+nav:
+  - Inicio: index.md
+  - Año 2026:
+    - 4° Medio:
+      - Física - Formación Diferenciada: 2026/4medio/fisica-diferenciada.md
+    - 1° Medio:
+      - Matemática: 2026/1medio/matematica.md
+      - Taller Vocacional: 2026/1medio/taller-vocacional.md
+      - PAES Matemática: 2026/1medio/paes-matematica.md
+    - 2° Medio:
+      - Taller Vocacional: 2026/2medio/taller-vocacional.md
+      - PAES Matemática: 2026/2medio/paes-matematica.md
