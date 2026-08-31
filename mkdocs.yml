@@ -1,17 +1,23 @@
-site_name: Mi Sitio Educativo
+site_name: Portafolio Educativo 2026
+site_author: Bernardo Cid Bravo
+site_url: https://tu-usuario.github.io/
+
 theme:
   name: material
   language: es
+  palette:
+    scheme: default
+    primary: indigo
+    accent: blue
+  features:
+    - navigation.instant
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - search.suggest
+    - search.highlight
 
-nav:
-  - Inicio: index.md
-  - Año 2026:
-    - 4° Medio:
-      - Física - Formación Diferenciada: 2026/4medio/fisica-diferenciada.md
-    - 1° Medio:
-      - Matemática: 2026/1medio/matematica.md
-      - Taller Vocacional: 2026/1medio/taller-vocacional.md
-      - PAES Matemática: 2026/1medio/paes-matematica.md
-    - 2° Medio:
-      - Taller Vocacional: 2026/2medio/taller-vocacional.md
-      - PAES Matemática: 2026/2medio/paes-matematica.md
+markdown_extensions:
+  - attr_list
+  - md_in_html
+  - admonition
